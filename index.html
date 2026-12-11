@@ -1,68 +1,68 @@
 <!doctype html>
 <html lang="de"><head><title>Lorenzos Kochbuch</title>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Lorenzos Kochbuch: 24 leichte Rezepte zum Abnehmen">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
 /* Layout: Buchseiten im Hochformat 2:3 untereinander, Seiten skalieren über Container-Einheiten. Palette: Navy, Türkis, Creme wie die Rezeptkarten. */
-:root{--bg:#E9E6E0;--ink:#14284B;--soft:#4A5A78;--tq:#17B3CE;--tq-d:#0B8CA3;--paper:#F7F3EC;--box:#EBE4DA;--shadow:0 10px 30px rgba(20,40,75,.18);--bar:rgba(247,243,236,.92);--serif:'Playfair Display',Georgia,serif;--sans:'Figtree',system-ui,sans-serif;--hand:'Playfair Display',Georgia,serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1726;--ink:#14284B;--soft:#4A5A78;--shadow:0 10px 30px rgba(0,0,0,.5);--bar:rgba(15,23,38,.92);--barink:#EAF3F6;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0F1726;--shadow:0 10px 30px rgba(0,0,0,.5);--bar:rgba(15,23,38,.92);--barink:#EAF3F6;color-scheme:dark}
-:root{--barink:#14284B}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--barink:#EAF3F6}}
+:root{--bg:#E6E8EC;--ink:#3A3F45;--soft:#5B6168;--tq:#8AD8FF;--tq-d:#3A3F45;--paper:#F8F8FA;--box:#ECEEF2;--shadow:0 10px 30px rgba(58,63,69,.18);--bar:rgba(248,248,250,.92);--serif:'Inter',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif;--hand:'Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1F2328;--ink:#3A3F45;--soft:#5B6168;--shadow:0 10px 30px rgba(0,0,0,.5);--bar:rgba(31,35,40,.92);--barink:#F8F8FA;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1F2328;--shadow:0 10px 30px rgba(0,0,0,.5);--bar:rgba(31,35,40,.92);--barink:#F8F8FA;color-scheme:dark}
+:root{--barink:#3A3F45}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--barink:#F8F8FA}}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px 14px;flex-wrap:wrap;align-items:center;justify-content:center;padding:10px 12px;margin:0 auto 22px;max-width:720px;background:var(--bar);backdrop-filter:blur(8px);border-radius:0 0 14px 14px;font-size:14px;font-weight:600}
 nav b{font-family:var(--serif);font-size:16px;color:var(--barink);margin-right:6px}
-nav a{color:var(--tq-d);text-decoration:none;padding:4px 2px}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav a{color:#4CD3EA}}
-:root[data-theme="dark"] nav a{color:#4CD3EA}
+nav a{color:#3A3F45;text-decoration:none;padding:4px 2px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav a{color:#8AD8FF}}
+:root[data-theme="dark"] nav a{color:#8AD8FF}
 nav a:hover,nav a:focus-visible{text-decoration:underline;outline:none}
 main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
-.page{container-type:inline-size;aspect-ratio:2/3;width:100%;background:var(--paper);box-shadow:var(--shadow);border-radius:4px;overflow:hidden;position:relative;color:#14284B;scroll-margin-top:70px}
+.page{container-type:inline-size;aspect-ratio:2/3;width:100%;background:var(--paper);box-shadow:var(--shadow);border-radius:4px;overflow:hidden;position:relative;color:#3A3F45;scroll-margin-top:70px}
 .card img{display:block;width:100%;height:100%;object-fit:cover}
 .in{position:absolute;inset:0;padding:6cqw 8cqw;display:flex;flex-direction:column}
 .eyebrow{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:2.4cqw;color:var(--tq-d)}
-h1,h2{font-family:var(--serif);margin:0;line-height:1.02;text-wrap:balance;color:#14284B}
-.rule{width:14cqw;height:.7cqw;background:#17B3CE;margin:3cqw 0}
+h1,h2{font-family:var(--serif);margin:0;line-height:1.02;text-wrap:balance;color:#3A3F45}
+.rule{width:14cqw;height:.7cqw;background:#8AD8FF;margin:3cqw 0}
 p{margin:0}
 /* Cover */
 .cover .mos{display:grid;grid-template-columns:repeat(4,1fr);gap:0;height:46%}
 .cover .mos img{width:100%;height:100%;object-fit:cover;display:block}
 .cover .in{top:46%;padding-top:6cqw}
 .cover h1{font-size:15.5cqw;font-weight:800}
-.cover .sub{font-size:4.2cqw;line-height:1.45;max-width:70cqw;color:#2E4166}
-.sticker{position:absolute;right:4cqw;top:calc(46% - 14cqw);width:28cqw;height:21cqw;background:#2BC3DC;border-radius:42% 58% 46% 54%/55% 45% 55% 45%;transform:rotate(-6deg);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--hand);font-style:italic;font-weight:600;font-size:4.6cqw;line-height:1.1;color:#0E1E3A;padding:2cqw}
-.cover .sm{margin-top:auto;font-size:2.7cqw;letter-spacing:.14em;text-transform:uppercase;color:#4A5A78;font-weight:600}
+.cover .sub{font-size:4.2cqw;line-height:1.45;max-width:70cqw;color:#3A3F45}
+.sticker{position:absolute;right:4cqw;top:calc(46% - 14cqw);width:28cqw;height:21cqw;background:#8AD8FF;border-radius:42% 58% 46% 54%/55% 45% 55% 45%;transform:rotate(-6deg);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--hand);font-weight:700;font-size:4.6cqw;line-height:1.1;color:#3A3F45;padding:2cqw}
+.cover .sm{margin-top:auto;font-size:2.7cqw;letter-spacing:.14em;text-transform:uppercase;color:#5B6168;font-weight:600}
 /* Text pages */
 .tp h2{font-size:8.4cqw;font-weight:700}
-.tp .lead{font-size:3.2cqw;line-height:1.5;color:#22345A}
-.tp .body{font-size:2.9cqw;line-height:1.5;display:flex;flex-direction:column;gap:2cqw;color:#22345A}
-.sig{font-family:var(--hand);font-style:italic;font-weight:500;font-size:5.4cqw;color:#0B8CA3;line-height:1;margin-top:1cqw}
-.note{margin-top:auto;background:#EBE4DA;border-radius:2.5cqw;padding:2.4cqw 3.2cqw;font-size:2.4cqw;line-height:1.5;color:#3A4A6C}
-.pill{display:inline-block;background:#17B3CE;color:#fff;font-weight:700;border-radius:99px;padding:.6cqw 2.6cqw;font-size:2.8cqw;letter-spacing:.03em}
+.tp .lead{font-size:3.2cqw;line-height:1.5;color:#3A3F45}
+.tp .body{font-size:2.9cqw;line-height:1.5;display:flex;flex-direction:column;gap:2cqw;color:#3A3F45}
+.sig{font-family:var(--hand);font-weight:700;font-size:5.4cqw;color:#3A3F45;line-height:1;margin-top:1cqw}
+.note{margin-top:auto;background:#ECEEF2;border-radius:2.5cqw;padding:2.4cqw 3.2cqw;font-size:2.4cqw;line-height:1.5;color:#3A3F45}
+.pill{display:inline-block;background:#8AD8FF;color:#3A3F45;font-weight:700;border-radius:99px;padding:.6cqw 2.6cqw;font-size:2.8cqw;letter-spacing:.03em}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;margin:2.4cqw 0}
-.big{border-radius:3cqw;padding:3cqw;background:#fff;box-shadow:0 1px 0 rgba(20,40,75,.08)}
-.big .n{font-family:var(--serif);font-weight:800;font-size:7cqw;line-height:1;color:#0B8CA3}
-.big .l{font-size:2.6cqw;line-height:1.4;margin-top:1.4cqw;color:#22345A}
+.big{border-radius:3cqw;padding:3cqw;background:#fff;box-shadow:0 1px 0 rgba(58,63,69,.08)}
+.big .n{font-family:var(--serif);font-weight:800;font-size:7cqw;line-height:1;color:#3A3F45}
+.big .l{font-size:2.6cqw;line-height:1.4;margin-top:1.4cqw;color:#3A3F45}
 .combo{display:grid;grid-template-columns:1fr auto;gap:.8cqw 3cqw;font-size:2.7cqw;align-items:baseline;background:#fff;border-radius:3cqw;padding:3.4cqw 4cqw}
-.combo .s{font-weight:700;color:#0B8CA3}
-.combo hr{grid-column:1/-1;border:0;border-top:1px solid #E1DACE;width:100%;margin:.6cqw 0}
+.combo .s{font-weight:700;color:#3A3F45}
+.combo hr{grid-column:1/-1;border:0;border-top:1px solid #DADDE3;width:100%;margin:.6cqw 0}
 /* TOC */
 .tg{display:grid;grid-template-columns:repeat(8,1fr);gap:1.6cqw;margin-top:2cqw}
-.t{display:flex;flex-direction:column;gap:.7cqw;text-decoration:none;color:#14284B;min-width:0}
-.t img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:top;border-radius:1.2cqw;box-shadow:0 2px 6px rgba(20,40,75,.2)}
-.tt{hyphens:manual;font-weight:700;font-size:1.45cqw;line-height:1.22}
-.tk{font-size:1.3cqw;color:#4A5A78}
-.t:hover img,.t:focus-visible img{outline:.5cqw solid #17B3CE;outline-offset:.2cqw}
+.t{display:flex;flex-direction:column;gap:.7cqw;text-decoration:none;color:#3A3F45;min-width:0}
+.t img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:top;border-radius:1.2cqw;box-shadow:0 2px 6px rgba(58,63,69,.2)}
+.tt{hyphens:auto;overflow-wrap:anywhere;font-weight:700;font-size:1.22cqw;line-height:1.22}
+.tk{font-size:1.15cqw;color:#5B6168}
+.t:hover img,.t:focus-visible img{outline:.5cqw solid #8AD8FF;outline-offset:.2cqw}
 .chap .photo{display:grid;grid-template-columns:1fr 1fr 1fr;height:44%}
 .chap .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .chap .in{top:44%;padding-top:7cqw}
 .chap h2{font-size:12cqw;font-weight:800}
 .shop{display:grid;grid-template-columns:1fr 1fr;gap:2cqw 4cqw;margin:2.4cqw 0 3cqw}
-.shop h3{margin:0 0 .6cqw;font-size:2.8cqw;color:#0B8CA3;letter-spacing:.06em;text-transform:uppercase}
-.shop ul{margin:0;padding:0;list-style:none;font-size:2.3cqw;line-height:1.36;color:#22345A}
-.shop li{display:flex;gap:1.6cqw}.shop li::before{content:"";flex:none;width:1.3cqw;height:1.3cqw;border-radius:50%;background:#17B3CE;margin-top:1.1cqw}
-.tipl{display:flex;flex-direction:column;gap:1.8cqw;margin-top:2.5cqw}.tip{background:#fff;border-radius:2.6cqw;padding:2cqw 3.4cqw;border-left:.9cqw solid #17B3CE}.tip b{display:block;font-size:2.9cqw;color:#0B8CA3;margin-bottom:.5cqw}.tip p{font-size:2.6cqw;line-height:1.45;color:#22345A}
+.shop h3{margin:0 0 .6cqw;font-size:2.8cqw;color:#3A3F45;letter-spacing:.06em;text-transform:uppercase}
+.shop ul{margin:0;padding:0;list-style:none;font-size:2.3cqw;line-height:1.36;color:#3A3F45}
+.shop li{display:flex;gap:1.6cqw}.shop li::before{content:"";flex:none;width:1.3cqw;height:1.3cqw;border-radius:50%;background:#8AD8FF;margin-top:1.1cqw}
+.tipl{display:flex;flex-direction:column;gap:1.8cqw;margin-top:2.5cqw}.tip{background:#fff;border-radius:2.6cqw;padding:2cqw 3.4cqw;border-left:.9cqw solid #8AD8FF}.tip b{display:block;font-size:2.9cqw;color:#3A3F45;margin-bottom:.5cqw}.tip p{font-size:2.6cqw;line-height:1.45;color:#3A3F45}
 #philosophie h2{font-size:7.4cqw}.ph .rule{margin:2cqw 0}.ph .tipl{gap:1.5cqw;margin-top:2cqw}.ph .tip{padding:1.6cqw 3cqw}.ph .tip p{font-size:2.35cqw;line-height:1.4}.ph .tip b{font-size:2.7cqw}
 .end h2{font-size:13cqw;font-weight:800}
 @media (max-width:560px){nav{font-size:13px}#inhalt{aspect-ratio:auto}#inhalt .in{position:static}.tg{grid-template-columns:repeat(3,1fr);gap:3cqw}.tt{font-size:3.4cqw}.tk{font-size:3cqw}#inhalt .eyebrow{font-size:3cqw}}
@@ -70,7 +70,7 @@ p{margin:0}
 #lb{position:fixed;inset:0;z-index:20;background:rgba(10,16,28,.94);overflow:auto;display:none;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 #lb.on{display:block}
 #lb img{display:block;width:max(100%,900px);height:auto;margin:0 auto}
-#lb button{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:21;background:#17B3CE;color:#fff;border:0;border-radius:99px;padding:10px 18px;font:700 15px var(--sans);cursor:pointer}
+#lb button{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:21;background:#8AD8FF;color:#3A3F45;border:0;border-radius:99px;padding:10px 18px;font:700 15px var(--sans);cursor:pointer}
 @media (max-width:560px){#lb img{width:max(100%,780px)}}
 </style></head><body>
 <nav aria-label="Kapitel"><b>Lorenzos Kochbuch</b><a href="#philosophie">Philosophie</a><a href="#inhalt">Inhalt</a><a href="#kap1">Unter 700 kcal</a><a href="#kap2">Große Mahlzeiten</a><a href="#kap3">Nachtisch</a><a href="#einkauf">Einkaufen</a><a href="#tipps">Küchentipps</a></nav>
@@ -88,7 +88,7 @@ p{margin:0}
 <section class="page tp" id="system"><div class="in"><div class="eyebrow">So funktioniert es</div><div class="rule"></div><h2>Zwei Mahlzeiten.<br>Ein klarer Plan.</h2>
 <div class="two"><div class="big"><span class="pill">Leicht</span><div class="n" style="margin-top:2cqw">&lt; 700</div><div class="l">Kalorien. Kapitel 1 mit 14 Rezepten, von Suppe bis Tacos.</div></div><div class="big"><span class="pill">Groß</span><div class="n" style="margin-top:2cqw">bis 1.300</div><div class="l">Kalorien. Kapitel 2 mit 6 Rezepten, wenn du richtig Hunger hast.</div></div></div>
 <div class="body"><p>Such dir jeden Tag ein leichtes und ein großes Gericht aus. Dazu kommt ein süßer Nachtisch aus Kapitel 3, etwa Protein-Eis oder eine Skyr-Bowl. Zusammen mit Obst und Getränken ohne Zucker landest du bei ungefähr 2.000 Kalorien.</p></div>
-<div style="font-weight:700;font-size:3.1cqw;margin:4cqw 0 1.6cqw;color:#0B8CA3;letter-spacing:.08em;text-transform:uppercase">Drei Beispiel-Tage (beide Mahlzeiten zusammen)</div>
+<div style="font-weight:700;font-size:3.1cqw;margin:4cqw 0 1.6cqw;color:#3A3F45;letter-spacing:.08em;text-transform:uppercase">Drei Beispiel-Tage (beide Mahlzeiten zusammen)</div>
 <div class="combo"><span>Thunfisch-Wrap + Rösti mit Lachs</span><span class="s">1.180 kcal</span><hr><span>Moqueca + Shrimps-Reispfanne</span><span class="s">1.340 kcal</span><hr><span>Steak-Tacos + Ei-Reis-Hackpfanne</span><span class="s">1.380 kcal</span></div>
 <div class="body" style="margin-top:3cqw"><p>Die großen Rezepte in diesem Buch liegen bei 750 bis 950 kcal. Dadurch bleibt Luft für Snacks, Obst, Protein-Pudding und Getränke bis ungefähr 2.000. Pro Rezept gilt: eine Portion, Kalorien gerundet.</p></div></div></section>
 
@@ -127,7 +127,7 @@ p{margin:0}
 <div class="tip"><b>Tiefkühlgemüse</b><p>Super, wenn es schnell gehen muss und du auf die Nährstoffe achtest.</p></div>
 <div class="tip"><b>Es darf scharf sein</b><p>Ein Spritzer Sriracha ist ein richtig guter Geschmacksverstärker für alle, die es gern pikant mögen.</p></div></div></div></section>
 
-<section class="page tp end" id="ende"><div class="in" style="justify-content:center"><div class="eyebrow">Zum Schluss</div><div class="rule"></div><h2>Du schaffst das.</h2><div class="body" style="margin-top:5cqw"><p class="lead">Fang mit einem Rezept an. Morgen kochst du das nächste. Es muss nicht perfekt sein, es muss nur schmecken und dich satt machen.</p><p>Wenn du magst, schick das Buch an Freunde, die auch abnehmen wollen. Zusammen kochen macht mehr Spaß.</p></div><div class="sig" style="font-size:9cqw;margin-top:5cqw">Guten Appetit!</div><p style="margin-top:2cqw;font-size:3.4cqw;color:#4A5A78">Dein Lorenzo</p></div></section>
+<section class="page tp end" id="ende"><div class="in" style="justify-content:center"><div class="eyebrow">Zum Schluss</div><div class="rule"></div><h2>Du schaffst das.</h2><div class="body" style="margin-top:5cqw"><p class="lead">Fang mit einem Rezept an. Morgen kochst du das nächste. Es muss nicht perfekt sein, es muss nur schmecken und dich satt machen.</p><p>Wenn du magst, schick das Buch an Freunde, die auch abnehmen wollen. Zusammen kochen macht mehr Spaß.</p></div><div class="sig" style="font-size:9cqw;margin-top:5cqw">Guten Appetit!</div><p style="margin-top:2cqw;font-size:3.4cqw;color:#5B6168">Dein Lorenzo</p></div></section>
 </main>
 <div id="lb" role="dialog" aria-label="Rezeptkarte groß"><button id="lbx" type="button">Schließen</button><img id="lbi" alt=""></div>
 <script>var lb=document.getElementById("lb"),li=document.getElementById("lbi");document.querySelectorAll(".card img").forEach(function(m){m.classList.add("zoom");m.addEventListener("click",function(){li.src=m.src;li.alt=m.alt;lb.classList.add("on");lb.scrollTop=0});});function cl(){lb.classList.remove("on")}document.getElementById("lbx").addEventListener("click",cl);lb.addEventListener("click",function(e){if(e.target===lb)cl()});document.addEventListener("keydown",function(e){if(e.key==="Escape")cl()});</script></body></html>
